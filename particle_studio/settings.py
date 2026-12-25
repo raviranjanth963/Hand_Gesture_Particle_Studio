@@ -25,7 +25,11 @@ SECRET_KEY = 'development-only-change-before-deployment'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
+ALLOWED_HOSTS = [
+    '127.0.0.1',
+    'localhost',
+    'hand-gesture-particle-studio.onrender.com',
+]
 
 
 # Application definition
@@ -144,3 +148,6 @@ MAILERS = {
 STATICFILES_DIRS = [BASE_DIR / 'studio' / 'static']
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
+CSRF_TRUSTED_ORIGINS = [
+    'https://hand-gesture-particle-studio.onrender.com',
+]
