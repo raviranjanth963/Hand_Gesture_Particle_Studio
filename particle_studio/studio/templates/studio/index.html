@@ -1,0 +1,284 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gesture Particle Studio</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet"
+          href="{% static 'studio/css/style.css' %}">
+</head>
+
+<body>
+
+    <main class="app-shell">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <a class="brand" href="#">
+                <span class="brand-mark">✳</span>
+                PARTICLE<span>STUDIO</span>
+            </a>
+
+            <div class="live-pill">
+                <i></i>
+                INTERACTIVE EXPERIENCE
+            </div>
+
+        </header>
+
+
+        <!-- INTRODUCTION -->
+        <section class="intro">
+
+            <p class="eyebrow">
+                YOUR HANDS. YOUR UNIVERSE.
+            </p>
+
+            <h1>
+                Shape the <span>invisible.</span>
+            </h1>
+
+            <p class="subhead">
+                Move your hand and watch a universe
+                of particles respond in real time.
+            </p>
+
+        </section>
+
+
+        <!-- MAIN PARTICLE SECTION -->
+        <section class="stage-wrap">
+
+            <!-- PARTICLE ANIMATION AREA -->
+            <div id="stage" class="stage">
+
+                <div class="stage-label">
+                    <span class="pulse-dot"></span>
+                    LIVE PARTICLE FIELD
+                </div>
+
+                <div id="loading" class="loading">
+                    Preparing your particle universe...
+                </div>
+
+                <!-- Webcam -->
+                <video
+                    id="webcam"
+                    autoplay
+                    playsinline
+                    muted>
+                </video>
+
+                <!-- Gesture information -->
+                <div class="stage-footer">
+
+                    <span id="gestureText">
+                        Gesture: waiting for camera
+                    </span>
+
+                    <span id="fpsText">
+                        3D ENGINE
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE CONTROL PANEL -->
+            <aside class="side-panel">
+
+                <div class="panel-heading">
+
+                    <span>CONTROL DECK</span>
+
+                    <span class="tiny-status">
+                        READY
+                    </span>
+
+                </div>
+
+
+                <!-- PARTICLE SHAPES -->
+                <div class="control-block">
+
+                    <p class="control-title">
+                        PARTICLE FORM
+                    </p>
+
+                    <div class="shape-grid">
+
+                        <button
+                            class="shape-btn active"
+                            data-shape="sphere">
+
+                            <b>◉</b>
+                            Sphere
+
+                        </button>
+
+                        <button
+                            class="shape-btn"
+                            data-shape="spiral">
+
+                            <b>◎</b>
+                            Spiral
+
+                        </button>
+
+                        <button
+                            class="shape-btn"
+                            data-shape="wave">
+
+                            <b>≋</b>
+                            Wave
+
+                        </button>
+
+                        <button
+                            class="shape-btn"
+                            data-shape="galaxy">
+
+                            <b>✳</b>
+                            Galaxy
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CAMERA CONTROL -->
+                <div class="control-block">
+
+                    <p class="control-title">
+                        CAMERA TRACKING
+                    </p>
+
+                    <button
+                        id="startCamera"
+                        class="primary-btn">
+
+                        ◎ &nbsp; Start camera
+
+                    </button>
+
+                    <p
+                        id="cameraStatus"
+                        class="help-text">
+
+                        Camera is off.
+                        Start it to use hand gestures.
+
+                    </p>
+
+                </div>
+
+
+                <!-- GESTURE GUIDE -->
+                <div class="control-block">
+
+                    <p class="control-title">
+                        GESTURE GUIDE
+                    </p>
+
+
+                    <div class="gesture-row">
+
+                        <span class="gesture-icon">
+                            ✋
+                        </span>
+
+                        <span>
+                            <b>Open palm</b>
+                            <small>Expand particles</small>
+                        </span>
+
+                    </div>
+
+
+                    <div class="gesture-row">
+
+                        <span class="gesture-icon">
+                            ✊
+                        </span>
+
+                        <span>
+                            <b>Closed fist</b>
+                            <small>Pull particles inward</small>
+                        </span>
+
+                    </div>
+
+
+                    <div class="gesture-row">
+
+                        <span class="gesture-icon">
+                            🤏
+                        </span>
+
+                        <span>
+                            <b>Pinch</b>
+                            <small>Enter spiral mode</small>
+                        </span>
+
+                    </div>
+
+
+                    <div class="gesture-row">
+
+                        <span class="gesture-icon">
+                            ↔
+                        </span>
+
+                        <span>
+                            <b>Move hand</b>
+                            <small>Rotate the universe</small>
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="bottom-note">
+
+            BUILT WITH
+
+            <span>THREE.JS</span>
+            +
+            <span>MEDIAPIPE</span>
+            +
+            <span>DJANGO</span>
+
+            <span class="footer-right">
+                Your camera feed stays in your browser.
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- Connect JavaScript -->
+    <script
+        type="module"
+        src="{% static 'studio/js/app.js' %}">
+    </script>
+
+</body>
+
+</html>
