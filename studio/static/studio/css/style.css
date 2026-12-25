@@ -130,8 +130,8 @@ body{
 #webcam{
     /* display:none; */
     display: block;
-    width: 320px;
-    height: 240px;
+    width: 240px;
+    height: 200px;
     position: absolute;
     top: 50px;
     right: 20px;
@@ -143,10 +143,10 @@ body{
 @media screen and (max-width: 768px) {
     video {
         display: block;
-        width: 110px;
-        height: 145px;
+        width: 90px;
+        height: 80px;
         position: absolute;
-        top: 15px;
+        top: 10px;
         right: 10px;
         z-index: 10;
         object-fit: cover;
@@ -157,7 +157,7 @@ body{
 @media screen and (max-width: 480px) {
     video {
         width: 85px;
-        height: 115px;
+        height: 75px;
         top: 10px;
         right: 8px;
         border-radius: 10px;
