@@ -130,8 +130,8 @@ body{
 #webcam{
     /* display:none; */
     display: block;
-    width: 210px;
-    height: 170px;
+    width: 180px;
+    height: 160px;
     position: absolute;
     top: 50px;
     right: 20px;
@@ -143,12 +143,12 @@ body{
 @media screen and (max-width: 768px) {
     video {
         display: block;
-        width: 60px;
-        height: 50px;
+        width: 40px;
+        height: 30px;
         position: absolute;
-        top: 4px;
-        right: 4px;
-        z-index: 10;
+        top: 3px;
+        right: 3px;
+        z-index: 5;
         object-fit: cover;
         border-radius: 12px;
     }
@@ -156,10 +156,10 @@ body{
 
 @media screen and (max-width: 480px) {
     video {
-        width: 55px;
-        height: 46px;
-        top: 3px;
-        right: 3px;
+        width: 35px;
+        height: 26px;
+        top: 2px;
+        right: 2px;
         border-radius: 10px;
     }
 }
